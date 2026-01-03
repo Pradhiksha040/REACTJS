@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log
+.DS_Store
+
+# Vite/build
+dist/
+.vscode/
+.env
+
+# project-level node_modules
+vite-project/node_modules/
+
+# Logs
+logs/
+*.log

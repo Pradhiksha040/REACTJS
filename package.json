@@ -1,0 +1,9 @@
+{
+  "name": "reactjs-root-proxy",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix vite-project run dev",
+    "start": "npm --prefix vite-project run dev",
+    "postinstall": "npm --prefix vite-project install"
+  }
+}
